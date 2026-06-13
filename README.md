@@ -1,36 +1,78 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Spybee Incidents
 
-## Getting Started
+Prueba técnica desarrollada para Spybee.
 
-First, run the development server:
+## Descripción
+
+Aplicación web para la gestión de incidencias en proyectos de construcción. Permite crear incidencias, visualizarlas en un mapa interactivo y consultar métricas y estadísticas a través de un dashboard.
+
+## Funcionalidades
+
+* Creación de incidencias mediante formulario.
+* Visualización de incidencias en mapa interactivo con Mapbox GL.
+* Dashboard con indicadores principales.
+* Gráficas dinámicas por estado y prioridad.
+* Gestión de estado global utilizando Zustand.
+* Diseño responsive para diferentes tamaños de pantalla.
+
+## Tecnologías utilizadas
+
+* Next.js
+* React
+* TypeScript
+* Zustand
+* Mapbox GL
+* SCSS
+* Recharts
+
+## Instalación
+
+Clonar el repositorio:
+
+```bash
+git clone https://github.com/FernandaAngell/spybee-incidents.git
+```
+
+Instalar dependencias:
+
+```bash
+npm install
+```
+
+Crear un archivo `.env.local` con la siguiente variable:
+
+```env
+NEXT_PUBLIC_MAPBOX_TOKEN=TU_TOKEN_DE_MAPBOX
+```
+
+Iniciar el proyecto:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Estructura principal
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```txt
+src/
+├── app/
+├── components/
+├── store/
+├── styles/
+└── data/
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Características implementadas
 
-## Learn More
+* Vista de mapa interactiva.
+* Flujo completo de creación de incidencias.
+* Visualización de incidencias sobre el mapa.
+* Dashboard de métricas.
+* Gestión de prioridades (Alta, Media y Baja).
+* Gráficas de estado y prioridad.
+* Navegación entre mapa y dashboard.
 
-To learn more about Next.js, take a look at the following resources:
+## Autor
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+María Fernanda Tolosa
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
